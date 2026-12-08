@@ -60,7 +60,7 @@ This project is an automated tool for detecting, quarantining, and alerting abou
 
 ```bash
 
-    git clone https://github.com/jagdishtripathy/Email-phishing-detector.git
+    git clone https://github.com/Keerthikv-11/Email-phishing-detector.git
     cd Email-phishing-detector
 ```
 
