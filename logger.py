@@ -12,3 +12,5 @@ def log_flagged_email(email):
     conn.commit()
     conn.close()
     print("Email logged.")
+
+    #Example
