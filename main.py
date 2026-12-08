@@ -18,7 +18,7 @@ def run():
         for email in emails:
             print(f"From: {email['from']}")
             print(f"Subject: {email['subject']}")
-            print(f"Body: {email['body']}\n")  # Print the body content
+            print(f"Body: {email['body']}\n") #print content
             
             # Check if the email body contains a phishing URL
             if check_url_virustotal(email['body']):

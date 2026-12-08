@@ -2,7 +2,7 @@ import imaplib
 import email
 
 # Configuration
-EMAIL_ADDRESS = ''   # Replace with your email
+EMAIL_ADDRESS = ''   # Replace with your email address
 EMAIL_PASSWORD = ''           # Replace with your password or app-specific password
 IMAP_SERVER = 'imap.gmail.com'           # Replace with your email provider's IMAP server
 

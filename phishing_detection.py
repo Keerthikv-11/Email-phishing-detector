@@ -19,5 +19,5 @@ def check_url_virustotal(email_body):
             if result.get('data', {}).get('attributes', {}).get('last_analysis_stats', {}).get('malicious', 0) > 0:
                 return True  # Flagged as phishing
 
-    return False  # No phishing detected
+    return False  # No phishing 
 
